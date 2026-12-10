@@ -60,6 +60,8 @@ explica o uso; este arquivo, como trabalhar no tema.
    reserva com as métricas ajustadas em `styles/fonts.css` e a opção em `font_heading` e `font_body`. O
    `src/index.tsx` pré-carrega a fonte dos títulos e a do texto. Antes de escolher uma fonte de títulos,
    confira os acentos ("você ê â ô ã õ ç ÇÃO") numa captura: circunflexo solto ou til torto não serve.
+   A entrelinha dos títulos (`--lh`, 1,04) fica acima da altura das maiúsculas acentuadas, que chega a 0,99
+   do tamanho da fonte nas fontes do tema: mais apertada, o til de "SALÃO" encosta no "O" da linha de cima.
 10. **Host externo** (imagem, iframe) que uma seção usa é declarado em `hosts`, no `theme.json`, e o build
     confere o formato.
 11. **Um CSS só,** sem framework: cada regra pesa em todas as páginas.
