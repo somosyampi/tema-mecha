@@ -1,6 +1,6 @@
 {
   "name": "Mecha",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "model": 2,
   "hosts": {
     "frame": [
@@ -23,8 +23,7 @@
       "Estilos para cabeçalho, banner, card, produto, carrinho, rodapé e filtros"
     ],
     "changes": [
-      "Títulos com mais espaço entre as linhas: a cedilha e os acentos das maiúsculas não encostam mais na linha de cima nem na de baixo",
-      "Capturas do catálogo refeitas com a entrelinha nova"
+      "Todas as seções aparecem com ícone na lista do editor: algumas ficavam sem ele"
     ],
     "segments": [
       "beleza"

@@ -1,6 +1,6 @@
 {
   "name": "Barra de vantagens",
-  "icon": "badge-check",
+  "icon": "medal",
   "pages": [
     "home",
     "product",
