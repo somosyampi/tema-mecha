@@ -32,7 +32,7 @@
   --h1: calc(clamp(3rem, 1.7rem + 5vw, 6.75rem) * var(--hs) * var(--hw));
   --h2: calc(clamp(2.6rem, 1.7rem + 3.4vw, 5rem) * var(--hs) * var(--hw));
   --h3: calc(clamp(1.45rem, 1.25rem + 0.6vw, 1.9rem) * var(--hs) * var(--hw));
-  --lh: 1.04;
+  --lh: 1.2;
   --gap: clamp(12px, 1.6vw, 24px);
   --section: calc(clamp(64px, 8vw, 128px) * var(--space, 1));
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
@@ -2075,7 +2075,6 @@ body:has(main[data-over]) .site-header[data-transparent]:not([data-sticky]) .log
 .card-name {
   display: -webkit-box;
   overflow: hidden;
-  padding-top: 0.1em;
   font-size: calc(1.375rem * var(--hw));
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
@@ -2802,6 +2801,12 @@ body:has(main[data-over]) .site-header[data-transparent]:not([data-sticky]) .log
   font-size: calc(clamp(5rem, 2.5rem + 9vw, 11rem) * var(--hs) * var(--hw));
 }
 
+/* O text-box corta a caixa na altura das maiúsculas: numa linha só, o número fica onde ficava com a entrelinha apertada. */
+:is(.results-list dd, .image-text-number) {
+  line-height: var(--lh);
+  text-box: trim-both cap alphabetic;
+}
+
 .results-list small {
   margin-top: 0.3em;
   color: var(--hi);
@@ -3418,7 +3423,6 @@ body:has(main[data-over]) .site-header[data-transparent]:not([data-sticky]) .log
 .logo-word {
   color: var(--fg-2);
   font-size: calc(var(--logo-h, 36px) * 0.7);
-  line-height: 1.2;
   white-space: nowrap;
 }
 
@@ -4017,7 +4021,6 @@ body:has(main[data-over]) .site-header[data-transparent]:not([data-sticky]) .log
 .buy-bar-name {
   overflow: hidden;
   font-size: calc(1.4rem * var(--hw));
-  line-height: 1.2;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
