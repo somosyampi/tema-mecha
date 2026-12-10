@@ -2802,10 +2802,13 @@ body:has(main[data-over]) .site-header[data-transparent]:not([data-sticky]) .log
   font-size: calc(clamp(5rem, 2.5rem + 9vw, 11rem) * var(--hs) * var(--hw));
 }
 
-/* O text-box corta a caixa na altura das maiúsculas: numa linha só, o número fica onde ficava com a entrelinha apertada. */
-:is(.results-list dd, .image-text-number) {
-  line-height: var(--lh);
-  text-box: trim-both cap alphabetic;
+/* O text-box corta a caixa na altura das maiúsculas: numa linha só, o número fica onde ficava com a entrelinha apertada,
+   que segue valendo no navegador sem text-box. */
+@supports (text-box: trim-both cap alphabetic) {
+  :is(.results-list dd, .image-text-number) {
+    line-height: var(--lh);
+    text-box: trim-both cap alphabetic;
+  }
 }
 
 .results-list small {
