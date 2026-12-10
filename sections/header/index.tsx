@@ -56,7 +56,7 @@ export default function Header({ settings, store, model }: Props) {
     .map((item) => ({ label: item.label, icon: item.icon, href: item.link ? route(item.link, store) : `/busca?q=${encodeURIComponent(item.label)}` }))
   const logo = (
     <Link href="/" className="logo">
-      {store.logo_url ? <Image src={store.logo_url} alt={store.name} fill sizes="260px" loading="eager" /> : store.name}
+      {store.logo_url ? <Image src={store.logo_url} alt={store.name} fill sizes="260px" loading="eager" /> : <span className="logo-text">{store.name}</span>}
     </Link>
   )
   const categories = style !== 'minimal' && store.categories.length + promotions.length > 0 && (
