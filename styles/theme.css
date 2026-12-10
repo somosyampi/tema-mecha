@@ -800,8 +800,18 @@ img.example {
   align-items: center;
   justify-content: center;
   min-height: 44px;
+  overflow: hidden;
   font-size: 30px;
-  white-space: nowrap;
+  text-align: center;
+}
+
+.logo-text {
+  display: -webkit-box;
+  overflow: hidden;
+  line-height: var(--lh);
+  text-overflow: ellipsis;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
 }
 
 .logo:has(img) {
@@ -894,6 +904,7 @@ img.example {
 
   .site-header[data-style='types'] .logo {
     justify-content: flex-start;
+    text-align: start;
   }
 
   .site-header[data-style='types'] .logo img {
