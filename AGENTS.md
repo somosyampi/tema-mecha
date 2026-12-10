@@ -60,8 +60,10 @@ explica o uso; este arquivo, como trabalhar no tema.
    reserva com as métricas ajustadas em `styles/fonts.css` e a opção em `font_heading` e `font_body`. O
    `src/index.tsx` pré-carrega a fonte dos títulos e a do texto. Antes de escolher uma fonte de títulos,
    confira os acentos ("você ê â ô ã õ ç ÇÃO") numa captura: circunflexo solto ou til torto não serve.
-   A entrelinha dos títulos (`--lh`, 1,04) fica acima da altura das maiúsculas acentuadas, que chega a 0,99
-   do tamanho da fonte nas fontes do tema: mais apertada, o til de "SALÃO" encosta no "O" da linha de cima.
+   A entrelinha dos títulos (`--lh`) é a menor em que um Ç não encosta num acento logo abaixo: 1,2 com a
+   Big Shoulders (o mínimo dela é 1,14) e 1,28 com as fontes largas, pelo `data-heading='wide'` (a Albert
+   Sans Black pede 1,26; a Red Hat Display e a fonte do sistema, menos de 1,18). Mais apertada, o til de
+   "SALÃO" encosta no "O" da linha de cima.
 10. **Host externo** (imagem, iframe) que uma seção usa é declarado em `hosts`, no `theme.json`, e o build
     confere o formato.
 11. **Um CSS só,** sem framework: cada regra pesa em todas as páginas.
