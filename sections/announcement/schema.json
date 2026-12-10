@@ -1,0 +1,70 @@
+{
+  "name": "Barra de aviso",
+  "icon": "megaphone",
+  "pages": [],
+  "groups": [
+    "header"
+  ],
+  "settings": [
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Mensagens",
+      "placeholder": "Frete grátis acima de R$ 199\n5% off no Pix",
+      "help": "Uma por linha. Vazio, mostra as condições de pagamento da loja, como o desconto no Pix e as parcelas sem juros."
+    },
+    {
+      "id": "style",
+      "type": "select",
+      "label": "Estilo",
+      "options": [
+        {
+          "value": "ticker",
+          "label": "Correndo"
+        },
+        {
+          "value": "static",
+          "label": "Parada"
+        }
+      ],
+      "default": "ticker",
+      "display": "buttons",
+      "help": "Correndo, as mensagens passam em faixa contínua; para quem pede menos movimento no aparelho, ela fica parada."
+    },
+    {
+      "id": "speed",
+      "type": "select",
+      "label": "Velocidade",
+      "options": [
+        {
+          "value": "slow",
+          "label": "Lenta"
+        },
+        {
+          "value": "normal",
+          "label": "Média"
+        },
+        {
+          "value": "fast",
+          "label": "Rápida"
+        }
+      ],
+      "default": "normal",
+      "display": "buttons",
+      "visible_if": {
+        "style": "ticker"
+      }
+    },
+    {
+      "id": "link",
+      "type": "url",
+      "label": "Link"
+    },
+    {
+      "id": "only_home",
+      "type": "boolean",
+      "label": "Só na página inicial",
+      "default": false
+    }
+  ]
+}

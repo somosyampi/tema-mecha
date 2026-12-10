@@ -1,0 +1,344 @@
+{
+  "name": "Ativos",
+  "icon": "flask",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "O que tem dentro"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Ativos da *fórmula*",
+      "help": "Uma *palavra* entre asteriscos ganha o destaque do tema."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "key",
+      "type": "text",
+      "label": "Linha dos ativos nas especificações",
+      "group": "Conteúdo",
+      "default": "Ativos, Principais ativos",
+      "help": "Na página de produto e na landing page, aparecem só os ativos que o produto lista nas especificações, numa linha como \"Ativos: Queratina, Pantenol\". Nas outras páginas, a lista toda."
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Ativos",
+      "group": "Conteúdo",
+      "max": 24,
+      "help": "O que cada ativo faz, escrito uma vez só para todos os produtos.",
+      "fields": [
+        {
+          "id": "name",
+          "type": "text",
+          "label": "Nome"
+        },
+        {
+          "id": "benefit",
+          "type": "textarea",
+          "label": "O que faz"
+        },
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "none",
+              "label": "Sem ícone",
+              "image": "/icons/none.svg"
+            },
+            {
+              "value": "truck",
+              "label": "Frete / Entrega",
+              "image": "/icons/truck.svg"
+            },
+            {
+              "value": "return",
+              "label": "Troca / Devolução",
+              "image": "/icons/return.svg"
+            },
+            {
+              "value": "card",
+              "label": "Cartão de crédito",
+              "image": "/icons/card.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "barcode",
+              "label": "Boleto",
+              "image": "/icons/barcode.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Compra segura",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "shield",
+              "label": "Garantia",
+              "image": "/icons/shield.svg"
+            },
+            {
+              "value": "chat",
+              "label": "Atendimento",
+              "image": "/icons/chat.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente / Brinde",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo / Tempo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "star",
+              "label": "Qualidade / Avaliação",
+              "image": "/icons/star.svg"
+            },
+            {
+              "value": "heart",
+              "label": "Cuidado",
+              "image": "/icons/heart.svg"
+            },
+            {
+              "value": "leaf",
+              "label": "Natural / Vegano",
+              "image": "/icons/leaf.svg"
+            },
+            {
+              "value": "drop",
+              "label": "Hidratação",
+              "image": "/icons/drop.svg"
+            },
+            {
+              "value": "molecule",
+              "label": "Ativos / Fórmula",
+              "image": "/icons/molecule.svg"
+            },
+            {
+              "value": "bottle",
+              "label": "Produto / Frasco",
+              "image": "/icons/bottle.svg"
+            },
+            {
+              "value": "scissors",
+              "label": "Salão",
+              "image": "/icons/scissors.svg"
+            },
+            {
+              "value": "comb",
+              "label": "Pente / Finalização",
+              "image": "/icons/comb.svg"
+            },
+            {
+              "value": "sun",
+              "label": "Proteção térmica / Sol",
+              "image": "/icons/sun.svg"
+            },
+            {
+              "value": "sparkle",
+              "label": "Brilho / Novidade",
+              "image": "/icons/sparkle.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Desconto",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "tag",
+              "label": "Preço",
+              "image": "/icons/tag.svg"
+            },
+            {
+              "value": "award",
+              "label": "Prêmio / Destaque",
+              "image": "/icons/award.svg"
+            },
+            {
+              "value": "package",
+              "label": "Embalagem / Pedido",
+              "image": "/icons/package.svg"
+            },
+            {
+              "value": "check",
+              "label": "Aprovado",
+              "image": "/icons/check.svg"
+            },
+            {
+              "value": "pin",
+              "label": "Endereço / Retirada",
+              "image": "/icons/pin.svg"
+            },
+            {
+              "value": "store",
+              "label": "Loja física",
+              "image": "/icons/store.svg"
+            },
+            {
+              "value": "phone",
+              "label": "Telefone",
+              "image": "/icons/phone.svg"
+            },
+            {
+              "value": "liso",
+              "label": "Cabelo liso",
+              "image": "/icons/liso.svg"
+            },
+            {
+              "value": "ondulado",
+              "label": "Cabelo ondulado",
+              "image": "/icons/ondulado.svg"
+            },
+            {
+              "value": "cacheado",
+              "label": "Cabelo cacheado",
+              "image": "/icons/cacheado.svg"
+            },
+            {
+              "value": "crespo",
+              "label": "Cabelo crespo",
+              "image": "/icons/crespo.svg"
+            }
+          ],
+          "default": "none",
+          "display": "images"
+        }
+      ],
+      "default": [
+        {
+          "name": "Queratina",
+          "benefit": "Repõe a proteína do fio e devolve a força.",
+          "icon": "none"
+        },
+        {
+          "name": "Pantenol",
+          "benefit": "Hidrata e ajuda o fio a segurar a água.",
+          "icon": "none"
+        },
+        {
+          "name": "Óleo de argan",
+          "benefit": "Nutre, sela as pontas e dá brilho.",
+          "icon": "none"
+        },
+        {
+          "name": "Manteiga de karité",
+          "benefit": "Nutrição intensa para fios secos.",
+          "icon": "none"
+        },
+        {
+          "name": "Aminoácidos",
+          "benefit": "Reconstroem a fibra danificada.",
+          "icon": "none"
+        },
+        {
+          "name": "Glicerina",
+          "benefit": "Atrai a umidade e define os cachos.",
+          "icon": "none"
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "table",
+          "label": "Tabela periódica"
+        },
+        {
+          "value": "list",
+          "label": "Lista"
+        }
+      ],
+      "default": "table",
+      "display": "buttons",
+      "help": "Tabela periódica: cada ativo num quadrado, com as iniciais grandes."
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "accent-2",
+          "label": "Segundo acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "name": "Visto em",
+  "icon": "image-carousel",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Visto em"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Logos",
+      "group": "Conteúdo",
+      "max": 12,
+      "help": "Revistas, portais, salões parceiros ou prêmios. Sem imagem, aparece o nome.",
+      "fields": [
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Logo"
+        },
+        {
+          "id": "name",
+          "type": "text",
+          "label": "Nome"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "row",
+          "label": "Numa linha"
+        },
+        {
+          "value": "marquee",
+          "label": "Faixa correndo"
+        }
+      ],
+      "default": "row",
+      "display": "buttons"
+    },
+    {
+      "id": "monochrome",
+      "type": "boolean",
+      "label": "Logos em preto e branco",
+      "group": "Layout",
+      "default": true
+    },
+    {
+      "id": "height",
+      "type": "number",
+      "label": "Altura dos logos (px)",
+      "group": "Layout",
+      "min": 20,
+      "max": 80,
+      "step": 2,
+      "default": 36
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "accent-2",
+          "label": "Segundo acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "s",
+      "display": "buttons"
+    }
+  ]
+}

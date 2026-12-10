@@ -1,0 +1,41 @@
+{
+  "sections": [
+    {
+      "id": "main",
+      "type": "product-main"
+    },
+    {
+      "id": "rotina",
+      "type": "product-combos"
+    },
+    {
+      "id": "etapa",
+      "type": "schedule",
+      "settings": {
+        "eyebrow": "Etapa do cronograma",
+        "title": "Onde ele entra no *cronograma*",
+        "text": "Alterne as três etapas ao longo de quatro semanas, com o tratamento certo em cada lavagem."
+      }
+    },
+    {
+      "id": "como-usar",
+      "type": "how-to"
+    },
+    {
+      "id": "ativos",
+      "type": "actives"
+    },
+    {
+      "id": "avaliacoes",
+      "type": "product-feedback"
+    },
+    {
+      "id": "relacionados",
+      "type": "product-related"
+    },
+    {
+      "id": "barra",
+      "type": "buy-bar"
+    }
+  ]
+}

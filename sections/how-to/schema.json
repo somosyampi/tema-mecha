@@ -1,0 +1,164 @@
+{
+  "name": "Como usar",
+  "icon": "list-numbers",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Passo a passo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Como *usar*",
+      "help": "Uma *palavra* entre asteriscos ganha o destaque do tema."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "steps",
+      "type": "list",
+      "label": "Passos",
+      "group": "Conteúdo",
+      "max": 6,
+      "help": "Valem para todos os produtos. Para um passo a passo por produto, escreva nas especificações dele a linha \"Modo de uso: ...\": cada frase vira um passo.",
+      "fields": [
+        {
+          "id": "title",
+          "type": "text",
+          "label": "Título"
+        },
+        {
+          "id": "text",
+          "type": "textarea",
+          "label": "Texto"
+        }
+      ],
+      "default": [
+        {
+          "title": "Lave",
+          "text": "Aplique o shampoo no couro cabeludo, massageie com a ponta dos dedos e enxágue."
+        },
+        {
+          "title": "Trate",
+          "text": "Espalhe o tratamento mecha a mecha, do comprimento às pontas, e deixe agir pelo tempo indicado na embalagem."
+        },
+        {
+          "title": "Finalize",
+          "text": "Enxágue bem e finalize como preferir: ao natural, com difusor ou com escova."
+        }
+      ]
+    },
+    {
+      "id": "key",
+      "type": "text",
+      "label": "Linha do modo de uso nas especificações",
+      "group": "Conteúdo",
+      "default": "Modo de uso, Como usar",
+      "help": "Separe nomes alternativos por vírgula."
+    },
+    {
+      "id": "image",
+      "type": "image",
+      "label": "Imagem",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "tip",
+      "type": "text",
+      "label": "Dica",
+      "group": "Conteúdo",
+      "default": "Dica do salão: retire o excesso de água com uma toalha de microfibra antes de aplicar."
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "row",
+          "label": "Passos lado a lado"
+        },
+        {
+          "value": "list",
+          "label": "Lista"
+        }
+      ],
+      "default": "row",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "accent-2",
+          "label": "Segundo acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

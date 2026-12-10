@@ -1,0 +1,93 @@
+{
+  "name": "Mecha",
+  "version": "1.0.0",
+  "model": 2,
+  "hosts": {
+    "frame": [
+      "https://www.youtube-nocookie.com"
+    ],
+    "img": [
+      "https://i.ytimg.com"
+    ]
+  },
+  "catalog": {
+    "description": "Tema para lojas de cuidados com o cabelo, com cara de salão profissional: contraste forte, títulos condensados gigantes e uma cor vibrante. Vende pelo cronograma capilar, pela compra por tipo de cabelo, pelo antes e depois e pelos kits de tratamento.",
+    "highlights": [
+      "Cronograma capilar de 4 semanas, com o produto de cada etapa",
+      "Compra por tipo de cabelo, do liso ao crespo, com a curvatura desenhada",
+      "Antes e depois de arrastar, com desenho próprio quando não há foto",
+      "Produto com título gigante, preço no Pix, parcelas e barra de compra fixa",
+      "Landing page com comparativo, passo a passo, resultados e contagem",
+      "Selos de etapa (H, N, R) nos cards, a partir dos selos do produto",
+      "Três estilos prontos: Salão, Cachos e Brilho",
+      "Estilos para cabeçalho, banner, card, produto, carrinho, rodapé e filtros"
+    ],
+    "changes": [
+      "Primeira versão do Mecha: cronograma capilar, compra por tipo de cabelo, antes e depois e landing pages com comparativo e barra de compra fixa."
+    ],
+    "segments": [
+      "beleza"
+    ],
+    "features": [
+      "vitrine-com-abas",
+      "ranking",
+      "comparativo",
+      "antes-e-depois",
+      "rotina-em-passos",
+      "tela-cheia",
+      "cabecalho-fixo",
+      "segunda-foto",
+      "perguntas-frequentes",
+      "filtros-sem-recarregar",
+      "busca-com-sugestoes",
+      "compra-rapida",
+      "formatos-de-carrinho",
+      "layouts-de-galeria",
+      "barra-de-compra-fixa",
+      "video-do-produto",
+      "cashback",
+      "preco-por-quantidade",
+      "compre-junto",
+      "avaliacoes-e-perguntas",
+      "estoque-baixo",
+      "depoimentos",
+      "landing-pages",
+      "estilos-prontos"
+    ],
+    "demo": "https://tema-mecha.yampi-store.com",
+    "images": [
+      {
+        "src": "catalogo/inicio-computador.webp",
+        "alt": "Página inicial no computador, com o banner dividido em roxo, o título gigante e a mecha desenhada ao lado"
+      },
+      {
+        "src": "catalogo/inicio-celular.webp",
+        "alt": "Página inicial no celular, com os tipos de cabelo numa faixa abaixo do cabeçalho"
+      },
+      {
+        "src": "catalogo/produto-computador.webp",
+        "alt": "Página de produto no computador, com o nome em letras gigantes no topo e a galeria e a compra lado a lado"
+      },
+      {
+        "src": "catalogo/produto-celular.webp",
+        "alt": "Página de produto no celular, com o preço e o Pix logo abaixo do nome"
+      },
+      {
+        "src": "catalogo/categoria-computador.webp",
+        "alt": "Categoria Bolsas no computador, com a contagem de produtos e os cards com faixa de cor"
+      },
+      {
+        "src": "catalogo/categoria-celular.webp",
+        "alt": "Categoria Bolsas no celular, com duas colunas de cards"
+      },
+      {
+        "src": "catalogo/landing-computador.webp",
+        "alt": "Landing page no computador, com a contagem regressiva e o bloco de compra"
+      },
+      {
+        "src": "catalogo/landing-celular.webp",
+        "alt": "Landing page no celular, com a contagem regressiva no topo"
+      }
+    ]
+  }
+}

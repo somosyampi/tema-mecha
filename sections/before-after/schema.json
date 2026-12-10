@@ -1,0 +1,185 @@
+{
+  "name": "Antes e depois",
+  "icon": "image-banner-marketing",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "before",
+      "type": "image",
+      "label": "Foto do antes",
+      "group": "Fotos"
+    },
+    {
+      "id": "after",
+      "type": "image",
+      "label": "Foto do depois",
+      "group": "Fotos",
+      "help": "Use fotos do mesmo tamanho e enquadramento. Sem fotos, o tema desenha o fio antes e depois."
+    },
+    {
+      "id": "before_label",
+      "type": "text",
+      "label": "Rótulo do antes",
+      "group": "Fotos",
+      "default": "Antes"
+    },
+    {
+      "id": "after_label",
+      "type": "text",
+      "label": "Rótulo do depois",
+      "group": "Fotos",
+      "default": "Depois"
+    },
+    {
+      "id": "start",
+      "type": "number",
+      "label": "Posição inicial da divisória (%)",
+      "group": "Fotos",
+      "min": 10,
+      "max": 90,
+      "step": 5,
+      "default": 50,
+      "visible_if": {
+        "layout": "slider"
+      }
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Resultado no fio"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Do *frizz* ao brilho",
+      "help": "Uma *palavra* entre asteriscos ganha o destaque do tema."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Arraste para comparar. Depois de quatro semanas de cronograma, o fio fica alinhado, macio e com brilho."
+    },
+    {
+      "id": "points",
+      "type": "textarea",
+      "label": "Destaques",
+      "group": "Conteúdo",
+      "default": "Menos frizz desde a primeira semana\nFios alinhados e com movimento\nBrilho que dura até a próxima lavagem",
+      "help": "Um por linha, com um sinal de confirmado."
+    },
+    {
+      "id": "note",
+      "type": "text",
+      "label": "Observação",
+      "group": "Conteúdo",
+      "default": "Os resultados variam de pessoa para pessoa."
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botões",
+      "help": "Vazio, o botão não aparece."
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botões"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "slider",
+          "label": "Arrastar para comparar"
+        },
+        {
+          "value": "pair",
+          "label": "Lado a lado"
+        }
+      ],
+      "default": "slider",
+      "display": "buttons"
+    },
+    {
+      "id": "flip",
+      "type": "boolean",
+      "label": "Fotos à direita",
+      "group": "Layout",
+      "default": false
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "accent-2",
+          "label": "Segundo acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

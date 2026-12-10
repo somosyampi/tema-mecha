@@ -1,0 +1,55 @@
+{
+  "sections": [
+    {
+      "id": "banner",
+      "type": "hero"
+    },
+    {
+      "id": "vantagens",
+      "type": "trust-bar"
+    },
+    {
+      "id": "seu-cabelo",
+      "type": "hair-types"
+    },
+    {
+      "id": "mais-amados",
+      "type": "collection",
+      "settings": {
+        "ranked": true
+      }
+    },
+    {
+      "id": "cronograma",
+      "type": "schedule"
+    },
+    {
+      "id": "antes-e-depois",
+      "type": "before-after"
+    },
+    {
+      "id": "kits",
+      "type": "kits"
+    },
+    {
+      "id": "categorias",
+      "type": "categories"
+    },
+    {
+      "id": "resultados",
+      "type": "results"
+    },
+    {
+      "id": "depoimentos",
+      "type": "testimonials"
+    },
+    {
+      "id": "duvidas",
+      "type": "faq"
+    },
+    {
+      "id": "clube",
+      "type": "newsletter"
+    }
+  ]
+}

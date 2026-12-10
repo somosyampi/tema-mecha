@@ -1,0 +1,1133 @@
+[
+  {
+    "id": "color_background",
+    "type": "color",
+    "label": "Fundo",
+    "group": "Cores",
+    "default": "#FFFFFF",
+    "css": "--c-bg"
+  },
+  {
+    "id": "color_surface",
+    "type": "color",
+    "label": "Superfície",
+    "group": "Cores",
+    "help": "O fundo das fotos de produto, dos campos e das seções em destaque.",
+    "default": "#F1EFF6",
+    "css": "--c-surface"
+  },
+  {
+    "id": "color_text",
+    "type": "color",
+    "label": "Texto",
+    "group": "Cores",
+    "default": "#0E0D12",
+    "css": "--c-text"
+  },
+  {
+    "id": "color_muted",
+    "type": "color",
+    "label": "Texto secundário",
+    "group": "Cores",
+    "default": "#5C5868",
+    "css": "--c-muted"
+  },
+  {
+    "id": "color_border",
+    "type": "color",
+    "label": "Bordas e divisórias",
+    "group": "Cores",
+    "default": "#E1DDE9",
+    "css": "--c-border"
+  },
+  {
+    "id": "color_accent",
+    "type": "color",
+    "label": "Acento",
+    "group": "Cores",
+    "help": "A cor vibrante do tema: banner, barra de aviso, selos e as seções de acento.",
+    "default": "#6B2BF5",
+    "css": "--c-accent"
+  },
+  {
+    "id": "color_on_accent",
+    "type": "color",
+    "label": "Texto sobre o acento",
+    "group": "Cores",
+    "default": "#FFFFFF",
+    "css": "--c-on-accent"
+  },
+  {
+    "id": "color_accent_2",
+    "type": "color",
+    "label": "Segundo acento",
+    "group": "Cores",
+    "help": "Para as seções em \"Segundo acento\" e os detalhes que contrastam com o acento.",
+    "default": "#0E0D12",
+    "css": "--c-accent-2"
+  },
+  {
+    "id": "color_on_accent_2",
+    "type": "color",
+    "label": "Texto sobre o segundo acento",
+    "group": "Cores",
+    "default": "#FFFFFF",
+    "css": "--c-on-accent-2"
+  },
+  {
+    "id": "color_sale",
+    "type": "color",
+    "label": "Selo de promoção",
+    "group": "Cores",
+    "help": "O selo de desconto dos cards, o estoque baixo e as promoções no menu.",
+    "default": "#E0245E",
+    "css": "--c-sale"
+  },
+  {
+    "id": "color_sale_text",
+    "type": "color",
+    "label": "Texto do selo de promoção",
+    "group": "Cores",
+    "default": "#FFFFFF",
+    "css": "--c-sale-text"
+  },
+  {
+    "id": "color_save",
+    "type": "color",
+    "label": "Economia e cashback",
+    "group": "Cores",
+    "default": "#0B7A4B",
+    "css": "--c-save"
+  },
+  {
+    "id": "color_scheme",
+    "type": "select",
+    "label": "Controles do navegador",
+    "group": "Cores",
+    "options": [
+      {
+        "value": "light",
+        "label": "Claros"
+      },
+      {
+        "value": "dark",
+        "label": "Escuros"
+      }
+    ],
+    "default": "light",
+    "display": "buttons",
+    "help": "Campos, seletores e barras de rolagem do navegador; escuros combinam com fundo escuro.",
+    "css": "--color-scheme"
+  },
+  {
+    "id": "color_step_h",
+    "type": "color",
+    "label": "Hidratação (H)",
+    "group": "Cronograma capilar",
+    "help": "As cores das etapas no cronograma, nos selos dos cards e na página de produto.",
+    "default": "#8FD8FF",
+    "css": "--c-step-h"
+  },
+  {
+    "id": "color_step_n",
+    "type": "color",
+    "label": "Nutrição (N)",
+    "group": "Cronograma capilar",
+    "default": "#FFCC4D",
+    "css": "--c-step-n"
+  },
+  {
+    "id": "color_step_r",
+    "type": "color",
+    "label": "Reconstrução (R)",
+    "group": "Cronograma capilar",
+    "default": "#C9A8FF",
+    "css": "--c-step-r"
+  },
+  {
+    "id": "color_step_text",
+    "type": "color",
+    "label": "Texto sobre as etapas",
+    "group": "Cronograma capilar",
+    "default": "#0E0D12",
+    "css": "--c-step-text"
+  },
+  {
+    "id": "button_background",
+    "type": "color",
+    "label": "Fundo do botão principal",
+    "group": "Botões",
+    "help": "Vazio, usa a cor do texto.",
+    "css": "--c-button"
+  },
+  {
+    "id": "button_text",
+    "type": "color",
+    "label": "Texto do botão principal",
+    "group": "Botões",
+    "help": "Vazio, usa a cor de fundo.",
+    "css": "--c-button-text"
+  },
+  {
+    "id": "button_hover",
+    "type": "color",
+    "label": "Botão principal ao passar o mouse",
+    "group": "Botões",
+    "help": "Vazio, usa a cor de acento.",
+    "css": "--c-button-hover"
+  },
+  {
+    "id": "button_secondary",
+    "type": "color",
+    "label": "Botão secundário",
+    "group": "Botões",
+    "help": "A borda e o texto do botão de contorno. Vazio, usa a cor do texto.",
+    "css": "--c-button-2"
+  },
+  {
+    "id": "button_shape",
+    "type": "select",
+    "label": "Formato",
+    "group": "Botões",
+    "options": [
+      {
+        "value": "0px",
+        "label": "Reto"
+      },
+      {
+        "value": "6px",
+        "label": "Suave"
+      },
+      {
+        "value": "999px",
+        "label": "Pílula"
+      }
+    ],
+    "default": "0px",
+    "display": "buttons",
+    "css": "--button-radius"
+  },
+  {
+    "id": "button_case",
+    "type": "select",
+    "label": "Letras",
+    "group": "Botões",
+    "options": [
+      {
+        "value": "none",
+        "label": "Normal"
+      },
+      {
+        "value": "uppercase",
+        "label": "Maiúsculas"
+      }
+    ],
+    "default": "uppercase",
+    "display": "buttons",
+    "css": "--button-case"
+  },
+  {
+    "id": "header_background",
+    "type": "color",
+    "label": "Fundo do cabeçalho",
+    "group": "Cabeçalho, rodapé e aviso",
+    "help": "Vazio, usa a cor de fundo.",
+    "css": "--c-header"
+  },
+  {
+    "id": "header_text",
+    "type": "color",
+    "label": "Texto do cabeçalho",
+    "group": "Cabeçalho, rodapé e aviso",
+    "css": "--c-header-text"
+  },
+  {
+    "id": "footer_background",
+    "type": "color",
+    "label": "Fundo do rodapé",
+    "group": "Cabeçalho, rodapé e aviso",
+    "help": "Vazio, usa a cor do texto (rodapé escuro).",
+    "css": "--c-footer"
+  },
+  {
+    "id": "footer_text",
+    "type": "color",
+    "label": "Texto do rodapé",
+    "group": "Cabeçalho, rodapé e aviso",
+    "css": "--c-footer-text"
+  },
+  {
+    "id": "announcement_background",
+    "type": "color",
+    "label": "Fundo da barra de aviso",
+    "group": "Cabeçalho, rodapé e aviso",
+    "help": "Vazio, usa o segundo acento.",
+    "css": "--c-notice"
+  },
+  {
+    "id": "announcement_text",
+    "type": "color",
+    "label": "Texto da barra de aviso",
+    "group": "Cabeçalho, rodapé e aviso",
+    "css": "--c-notice-text"
+  },
+  {
+    "id": "font_heading",
+    "type": "select",
+    "label": "Fonte dos títulos",
+    "group": "Tipografia",
+    "options": [
+      {
+        "value": "\"Big Shoulders Display\",\"Big Shoulders Display Fallback\"",
+        "label": "Big Shoulders Display (condensada)"
+      },
+      {
+        "value": "\"Red Hat Display\",\"Red Hat Display Fallback\"",
+        "label": "Red Hat Display"
+      },
+      {
+        "value": "\"Albert Sans\",\"Albert Sans Fallback\"",
+        "label": "Albert Sans"
+      },
+      {
+        "value": "system-ui,-apple-system,\"Segoe UI\",Roboto",
+        "label": "Fonte do sistema"
+      }
+    ],
+    "default": "\"Big Shoulders Display\",\"Big Shoulders Display Fallback\"",
+    "help": "Big Shoulders Display, Red Hat Display e Albert Sans vêm com o tema.",
+    "css": "--font-heading"
+  },
+  {
+    "id": "font_body",
+    "type": "select",
+    "label": "Fonte do texto",
+    "group": "Tipografia",
+    "options": [
+      {
+        "value": "\"Albert Sans\",\"Albert Sans Fallback\"",
+        "label": "Albert Sans"
+      },
+      {
+        "value": "\"Red Hat Display\",\"Red Hat Display Fallback\"",
+        "label": "Red Hat Display"
+      },
+      {
+        "value": "system-ui,-apple-system,\"Segoe UI\",Roboto",
+        "label": "Fonte do sistema"
+      }
+    ],
+    "default": "\"Albert Sans\",\"Albert Sans Fallback\"",
+    "help": "A do sistema não pesa nada no carregamento.",
+    "css": "--font-body"
+  },
+  {
+    "id": "heading_scale",
+    "type": "number",
+    "label": "Tamanho dos títulos (%)",
+    "group": "Tipografia",
+    "min": 80,
+    "max": 130,
+    "step": 5,
+    "default": 100,
+    "css": "--heading-scale"
+  },
+  {
+    "id": "heading_weight",
+    "type": "select",
+    "label": "Peso dos títulos",
+    "group": "Tipografia",
+    "options": [
+      {
+        "value": 600,
+        "label": "Seminegrito"
+      },
+      {
+        "value": 700,
+        "label": "Negrito"
+      },
+      {
+        "value": 800,
+        "label": "Extra"
+      },
+      {
+        "value": 900,
+        "label": "Black"
+      }
+    ],
+    "default": 800,
+    "css": "--heading-weight"
+  },
+  {
+    "id": "heading_tracking",
+    "type": "number",
+    "label": "Espaço entre letras dos títulos",
+    "group": "Tipografia",
+    "min": -4,
+    "max": 8,
+    "step": 1,
+    "default": 0,
+    "css": "--heading-tracking",
+    "help": "Em centésimos do tamanho da letra."
+  },
+  {
+    "id": "heading_case",
+    "type": "select",
+    "label": "Letras dos títulos",
+    "group": "Tipografia",
+    "options": [
+      {
+        "value": "none",
+        "label": "Normal"
+      },
+      {
+        "value": "uppercase",
+        "label": "Maiúsculas"
+      }
+    ],
+    "default": "uppercase",
+    "display": "buttons",
+    "css": "--heading-case"
+  },
+  {
+    "id": "body_size",
+    "type": "number",
+    "label": "Tamanho do texto (px)",
+    "group": "Tipografia",
+    "min": 14,
+    "max": 18,
+    "step": 1,
+    "default": 16,
+    "css": "--body-size"
+  },
+  {
+    "id": "body_leading",
+    "type": "number",
+    "label": "Altura da linha do texto (%)",
+    "group": "Tipografia",
+    "min": 140,
+    "max": 180,
+    "step": 5,
+    "default": 155,
+    "css": "--body-leading"
+  },
+  {
+    "id": "label_case",
+    "type": "select",
+    "label": "Sobretítulos e rótulos",
+    "group": "Tipografia",
+    "options": [
+      {
+        "value": "none",
+        "label": "Normal"
+      },
+      {
+        "value": "uppercase",
+        "label": "Maiúsculas"
+      }
+    ],
+    "default": "uppercase",
+    "display": "buttons",
+    "help": "Os textos pequenos acima dos títulos e os títulos das colunas do rodapé.",
+    "css": "--label-case"
+  },
+  {
+    "id": "page_layout",
+    "type": "select",
+    "label": "Largura da página",
+    "group": "Layout",
+    "options": [
+      {
+        "value": "contained",
+        "label": "Contida"
+      },
+      {
+        "value": "full",
+        "label": "Tela cheia"
+      }
+    ],
+    "default": "contained",
+    "display": "buttons",
+    "help": "Na tela cheia, banners e vitrines vão até a borda, e a largura máxima abaixo não vale."
+  },
+  {
+    "id": "page_width",
+    "type": "number",
+    "label": "Largura máxima do conteúdo (px)",
+    "group": "Layout",
+    "min": 1000,
+    "max": 1600,
+    "step": 20,
+    "default": 1360,
+    "css": "--page-width"
+  },
+  {
+    "id": "spacing",
+    "type": "select",
+    "label": "Espaço entre as seções",
+    "group": "Layout",
+    "options": [
+      {
+        "value": "0.7",
+        "label": "Compacto"
+      },
+      {
+        "value": "1",
+        "label": "Confortável"
+      },
+      {
+        "value": "1.35",
+        "label": "Amplo"
+      }
+    ],
+    "default": "1",
+    "display": "buttons",
+    "css": "--space"
+  },
+  {
+    "id": "radius",
+    "type": "number",
+    "label": "Cantos (px)",
+    "group": "Layout",
+    "min": 0,
+    "max": 28,
+    "step": 1,
+    "default": 0,
+    "css": "--radius",
+    "help": "Fotos, cards, campos e janelas."
+  },
+  {
+    "id": "rule",
+    "type": "select",
+    "label": "Linhas",
+    "group": "Layout",
+    "options": [
+      {
+        "value": "1px",
+        "label": "Finas"
+      },
+      {
+        "value": "2px",
+        "label": "Grossas"
+      }
+    ],
+    "default": "2px",
+    "display": "buttons",
+    "help": "As divisórias das seções, dos cards e das tabelas.",
+    "css": "--rule"
+  },
+  {
+    "id": "motion",
+    "type": "select",
+    "label": "Animações ao rolar a página",
+    "group": "Layout",
+    "options": [
+      {
+        "value": "view()",
+        "label": "Ligadas"
+      },
+      {
+        "value": "none",
+        "label": "Desligadas"
+      }
+    ],
+    "default": "view()",
+    "display": "buttons",
+    "help": "Sempre desligadas para quem pede menos movimento no aparelho.",
+    "css": "--motion"
+  },
+  {
+    "id": "header_style",
+    "type": "select",
+    "label": "Estilo",
+    "group": "Cabeçalho e menu",
+    "options": [
+      {
+        "value": "types",
+        "label": "Tipos de cabelo na barra",
+        "image": "/editor/cabecalho-tipos.svg"
+      },
+      {
+        "value": "center",
+        "label": "Logo no centro",
+        "image": "/editor/cabecalho-centro.svg"
+      },
+      {
+        "value": "minimal",
+        "label": "Mínimo, com gaveta",
+        "image": "/editor/cabecalho-minimo.svg"
+      }
+    ],
+    "default": "types",
+    "display": "images",
+    "help": "Tipos de cabelo na barra: o logo à esquerda e os tipos de cabelo, com ícones, ao lado; as categorias numa linha embaixo. No celular, os tipos viram uma faixa que desliza."
+  },
+  {
+    "id": "header_sticky",
+    "type": "boolean",
+    "label": "Fixar no topo ao rolar",
+    "group": "Cabeçalho e menu",
+    "default": true
+  },
+  {
+    "id": "header_transparent",
+    "type": "boolean",
+    "label": "Transparente sobre o banner principal",
+    "group": "Cabeçalho e menu",
+    "default": false,
+    "help": "Quando a página começa com o banner principal no estilo \"Imagem cheia\". O logo e os ícones ficam brancos sobre a foto."
+  },
+  {
+    "id": "mobile_menu",
+    "type": "select",
+    "label": "Gaveta do menu",
+    "group": "Cabeçalho e menu",
+    "options": [
+      {
+        "value": "drawer",
+        "label": "Lateral"
+      },
+      {
+        "value": "fullscreen",
+        "label": "Tela cheia"
+      }
+    ],
+    "default": "drawer",
+    "display": "buttons"
+  },
+  {
+    "id": "hero_style",
+    "type": "select",
+    "label": "Estilo",
+    "group": "Banner principal",
+    "options": [
+      {
+        "value": "split",
+        "label": "Dividido",
+        "image": "/editor/banner-dividido.svg"
+      },
+      {
+        "value": "poster",
+        "label": "Cartaz",
+        "image": "/editor/banner-cartaz.svg"
+      },
+      {
+        "value": "image",
+        "label": "Imagem cheia",
+        "image": "/editor/banner-imagem.svg"
+      }
+    ],
+    "default": "split",
+    "display": "images",
+    "help": "Dividido: metade em cor sólida, com o título gigante, e metade imagem. Cartaz: o título na largura toda, com a imagem embaixo. Imagem cheia: o texto sobre a foto. Sem foto, o tema desenha uma mecha no lugar."
+  },
+  {
+    "id": "categories_style",
+    "type": "select",
+    "label": "Estilo",
+    "group": "Categorias",
+    "options": [
+      {
+        "value": "tiles",
+        "label": "Blocos de cor"
+      },
+      {
+        "value": "photo",
+        "label": "Foto com o nome"
+      },
+      {
+        "value": "index",
+        "label": "Lista gigante"
+      }
+    ],
+    "default": "tiles",
+    "display": "buttons",
+    "help": "Lista gigante: os nomes em letras enormes, com a foto aparecendo ao passar o mouse."
+  },
+  {
+    "id": "card_style",
+    "type": "select",
+    "label": "Estilo",
+    "group": "Card de produto",
+    "options": [
+      {
+        "value": "band",
+        "label": "Faixa de cor",
+        "image": "/editor/card-faixa.svg"
+      },
+      {
+        "value": "label",
+        "label": "Rótulo",
+        "image": "/editor/card-rotulo.svg"
+      },
+      {
+        "value": "clean",
+        "label": "Limpo",
+        "image": "/editor/card-limpo.svg"
+      }
+    ],
+    "default": "band",
+    "display": "images",
+    "help": "Faixa de cor: uma faixa na cor da etapa do cronograma (pelo selo do produto) e a compra rápida numa barra. Rótulo: borda grossa e o preço numa etiqueta. Limpo: centralizado, com a compra num botão redondo."
+  },
+  {
+    "id": "card_ratio",
+    "type": "select",
+    "label": "Formato da foto",
+    "group": "Card de produto",
+    "options": [
+      {
+        "value": "1 / 1",
+        "label": "Quadrado"
+      },
+      {
+        "value": "4 / 5",
+        "label": "Retrato"
+      },
+      {
+        "value": "3 / 4",
+        "label": "Alto"
+      }
+    ],
+    "default": "1 / 1",
+    "display": "buttons",
+    "css": "--card-ratio"
+  },
+  {
+    "id": "card_fit",
+    "type": "select",
+    "label": "Ajuste da foto",
+    "group": "Card de produto",
+    "options": [
+      {
+        "value": "contain",
+        "label": "Inteira"
+      },
+      {
+        "value": "cover",
+        "label": "Preenchendo"
+      }
+    ],
+    "default": "contain",
+    "display": "buttons",
+    "css": "--card-fit"
+  },
+  {
+    "id": "card_hover",
+    "type": "boolean",
+    "label": "Segunda foto ao passar o mouse",
+    "group": "Card de produto",
+    "default": true,
+    "help": "Nos produtos com mais de uma foto."
+  },
+  {
+    "id": "card_discount",
+    "type": "boolean",
+    "label": "Selo de desconto",
+    "group": "Card de produto",
+    "default": true
+  },
+  {
+    "id": "card_flags",
+    "type": "boolean",
+    "label": "Selos do produto",
+    "group": "Card de produto",
+    "default": true,
+    "help": "Os selos cadastrados no produto. Os chamados Hidratação, Nutrição e Reconstrução viram o selo da etapa, nas cores do cronograma."
+  },
+  {
+    "id": "card_rating",
+    "type": "boolean",
+    "label": "Nota das avaliações",
+    "group": "Card de produto",
+    "default": true
+  },
+  {
+    "id": "card_installments",
+    "type": "boolean",
+    "label": "Parcelas",
+    "group": "Card de produto",
+    "default": true
+  },
+  {
+    "id": "card_pix",
+    "type": "boolean",
+    "label": "Preço no Pix",
+    "group": "Card de produto",
+    "default": true,
+    "help": "Quando a loja tem desconto no Pix."
+  },
+  {
+    "id": "quick_buy",
+    "type": "boolean",
+    "label": "Compra rápida",
+    "group": "Card de produto",
+    "default": true,
+    "help": "O botão que põe no carrinho sem abrir o produto, nos produtos sem variação."
+  },
+  {
+    "id": "product_layout",
+    "type": "select",
+    "label": "Layout",
+    "group": "Página de produto",
+    "options": [
+      {
+        "value": "top",
+        "label": "Título no topo",
+        "image": "/editor/produto-topo.svg"
+      },
+      {
+        "value": "classic",
+        "label": "Galeria lateral clássica",
+        "image": "/editor/produto-classico.svg"
+      },
+      {
+        "value": "grid",
+        "label": "Galeria em grade",
+        "image": "/editor/produto-grade.svg"
+      }
+    ],
+    "default": "top",
+    "display": "images",
+    "help": "Título no topo: o nome do produto em letras gigantes na largura toda, com a galeria e a compra lado a lado embaixo. Galeria em grade: todas as fotos numa grade, com a compra fixa ao lado."
+  },
+  {
+    "id": "product_gallery",
+    "type": "select",
+    "label": "Miniaturas das fotos",
+    "group": "Página de produto",
+    "options": [
+      {
+        "value": "side",
+        "label": "Ao lado"
+      },
+      {
+        "value": "bottom",
+        "label": "Embaixo"
+      },
+      {
+        "value": "numbers",
+        "label": "Numeradas"
+      }
+    ],
+    "default": "bottom",
+    "display": "buttons",
+    "help": "Numeradas: as miniaturas viram números, 01, 02, 03. Não vale para a galeria em grade."
+  },
+  {
+    "id": "product_info",
+    "type": "select",
+    "label": "Descrição, detalhes e entrega",
+    "group": "Página de produto",
+    "options": [
+      {
+        "value": "accordion",
+        "label": "Em acordeão"
+      },
+      {
+        "value": "tabs",
+        "label": "Em abas"
+      }
+    ],
+    "default": "accordion",
+    "display": "buttons"
+  },
+  {
+    "id": "listing_filters",
+    "type": "select",
+    "label": "Filtros",
+    "group": "Vitrine e busca",
+    "options": [
+      {
+        "value": "drawer",
+        "label": "Num painel"
+      },
+      {
+        "value": "sidebar",
+        "label": "Na lateral"
+      },
+      {
+        "value": "bar",
+        "label": "Numa barra no topo"
+      },
+      {
+        "value": "hidden",
+        "label": "Esconder"
+      }
+    ],
+    "default": "drawer",
+    "help": "Nas categorias, coleções e na busca. No celular, os filtros abrem sempre num painel. Eles vêm do cadastro dos produtos: a marca, as categorias e os filtros de cada produto, como cor e tamanho."
+  },
+  {
+    "id": "logo_width",
+    "type": "number",
+    "label": "Largura do logo (px)",
+    "group": "Logo",
+    "min": 60,
+    "max": 260,
+    "step": 4,
+    "default": 132,
+    "css": "--logo-width"
+  },
+  {
+    "id": "logo_filter",
+    "type": "select",
+    "label": "Cor do logo",
+    "group": "Logo",
+    "options": [
+      {
+        "value": "none",
+        "label": "Original"
+      },
+      {
+        "value": "brightness(0) invert(1)",
+        "label": "Branco"
+      },
+      {
+        "value": "brightness(0)",
+        "label": "Preto"
+      }
+    ],
+    "default": "none",
+    "display": "buttons",
+    "help": "Branco ou preto deixam o logo legível sobre um fundo escuro ou claro.",
+    "css": "--logo-filter"
+  },
+  {
+    "id": "footer_logo_filter",
+    "type": "select",
+    "label": "Cor do logo no rodapé",
+    "group": "Logo",
+    "options": [
+      {
+        "value": "none",
+        "label": "Original"
+      },
+      {
+        "value": "brightness(0) invert(1)",
+        "label": "Branco"
+      },
+      {
+        "value": "brightness(0)",
+        "label": "Preto"
+      }
+    ],
+    "default": "brightness(0) invert(1)",
+    "display": "buttons",
+    "css": "--footer-logo-filter"
+  },
+  {
+    "id": "cart_layout",
+    "type": "select",
+    "label": "Formato",
+    "group": "Carrinho",
+    "options": [
+      {
+        "value": "drawer",
+        "label": "Gaveta lateral"
+      },
+      {
+        "value": "sheet",
+        "label": "Painel de baixo"
+      },
+      {
+        "value": "dropdown",
+        "label": "Sob o ícone"
+      }
+    ],
+    "default": "drawer",
+    "display": "buttons",
+    "help": "Painel de baixo: o carrinho sobe da borda inferior da tela, largo no computador. Sob o ícone: desce compacto do ícone do carrinho."
+  },
+  {
+    "id": "cart_item_savings",
+    "type": "boolean",
+    "label": "Mostrar quanto cada produto ficou mais barato",
+    "group": "Carrinho",
+    "default": true
+  },
+  {
+    "id": "cart_savings",
+    "type": "boolean",
+    "label": "Mostrar o total economizado",
+    "group": "Carrinho",
+    "default": true
+  },
+  {
+    "id": "cart_empty_text",
+    "type": "richtext",
+    "label": "Texto do carrinho vazio",
+    "group": "Carrinho",
+    "default": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "Comece pela etapa que o seu cabelo pede hoje: hidratação, nutrição ou reconstrução."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cart_empty_button",
+    "type": "text",
+    "label": "Botão do carrinho vazio",
+    "group": "Carrinho",
+    "default": "Ver os produtos",
+    "help": "Vazio, o botão não aparece."
+  },
+  {
+    "id": "cart_empty_link",
+    "type": "url",
+    "label": "Link do botão",
+    "group": "Carrinho",
+    "default": "/"
+  },
+  {
+    "id": "footer_style",
+    "type": "select",
+    "label": "Estilo",
+    "group": "Rodapé",
+    "options": [
+      {
+        "value": "columns",
+        "label": "Colunas"
+      },
+      {
+        "value": "poster",
+        "label": "Marca gigante"
+      },
+      {
+        "value": "compact",
+        "label": "Compacto"
+      }
+    ],
+    "default": "poster",
+    "display": "buttons",
+    "help": "Marca gigante: o nome da loja em letras enormes, na largura toda, no fim da página."
+  },
+  {
+    "id": "lp_style",
+    "type": "select",
+    "label": "Estilo das seções",
+    "group": "Landing page",
+    "options": [
+      {
+        "value": "poster",
+        "label": "Cartaz"
+      },
+      {
+        "value": "clean",
+        "label": "Limpo"
+      },
+      {
+        "value": "blocks",
+        "label": "Blocos de cor"
+      }
+    ],
+    "default": "poster",
+    "display": "buttons",
+    "help": "Cartaz: títulos gigantes e linhas grossas. Limpo: títulos menores e mais respiro. Blocos de cor: as seções se alternam entre o fundo, o acento e o contraste."
+  },
+  {
+    "id": "lp_offer",
+    "type": "select",
+    "label": "Compra",
+    "group": "Landing page",
+    "options": [
+      {
+        "value": "side",
+        "label": "Galeria ao lado"
+      },
+      {
+        "value": "stack",
+        "label": "Galeria em cima"
+      },
+      {
+        "value": "panel",
+        "label": "Compra num painel"
+      }
+    ],
+    "default": "side",
+    "display": "buttons",
+    "help": "Galeria em cima: uma coluna só, como página de venda no celular. Compra num painel: o bloco de compra fica numa caixa com a cor de acento."
+  },
+  {
+    "id": "lp_countdown",
+    "type": "select",
+    "label": "Contagem regressiva",
+    "group": "Landing page",
+    "options": [
+      {
+        "value": "band",
+        "label": "Faixa"
+      },
+      {
+        "value": "blocks",
+        "label": "Blocos"
+      },
+      {
+        "value": "line",
+        "label": "Discreta"
+      }
+    ],
+    "default": "band",
+    "display": "buttons"
+  },
+  {
+    "id": "lp_guarantees",
+    "type": "select",
+    "label": "Garantias",
+    "group": "Landing page",
+    "options": [
+      {
+        "value": "cards",
+        "label": "Cartões"
+      },
+      {
+        "value": "row",
+        "label": "Em linha"
+      },
+      {
+        "value": "seals",
+        "label": "Selos"
+      }
+    ],
+    "default": "cards",
+    "display": "buttons"
+  },
+  {
+    "id": "lp_reviews",
+    "type": "select",
+    "label": "Avaliações",
+    "group": "Landing page",
+    "options": [
+      {
+        "value": "wall",
+        "label": "Mural"
+      },
+      {
+        "value": "list",
+        "label": "Lista"
+      }
+    ],
+    "default": "wall",
+    "display": "buttons"
+  },
+  {
+    "id": "lp_button",
+    "type": "color",
+    "label": "Botão de compra",
+    "group": "Landing page",
+    "help": "Vazio, usa a cor de acento.",
+    "css": "--c-lp-button"
+  },
+  {
+    "id": "lp_button_text",
+    "type": "color",
+    "label": "Texto do botão de compra",
+    "group": "Landing page",
+    "css": "--c-lp-button-text"
+  }
+]

@@ -1,0 +1,195 @@
+{
+  "name": "Perguntas frequentes",
+  "icon": "comment",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Dúvidas"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Perguntas *frequentes*",
+      "help": "Uma *palavra* entre asteriscos ganha o destaque do tema."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Perguntas",
+      "group": "Conteúdo",
+      "max": 20,
+      "fields": [
+        {
+          "id": "question",
+          "type": "text",
+          "label": "Pergunta"
+        },
+        {
+          "id": "answer",
+          "type": "richtext",
+          "label": "Resposta"
+        }
+      ],
+      "default": [
+        {
+          "question": "Com que frequência faço o cronograma?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "O ciclo dura quatro semanas, com três lavagens por semana. Depois dele, repita ou ajuste conforme o fio responder."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Como sei qual etapa o meu cabelo pede?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Fio sem brilho e áspero pede hidratação; ressecado e com frizz, nutrição; elástico e quebradiço, reconstrução."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Os produtos servem para todos os tipos de cabelo?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Cada produto diz na página para qual cabelo é indicado. Na dúvida, fale com a gente."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "split",
+          "label": "Título ao lado"
+        },
+        {
+          "value": "stacked",
+          "label": "Título em cima"
+        }
+      ],
+      "default": "split",
+      "display": "buttons"
+    },
+    {
+      "id": "single",
+      "type": "boolean",
+      "label": "Uma pergunta aberta por vez",
+      "group": "Layout",
+      "default": true
+    },
+    {
+      "id": "first_open",
+      "type": "boolean",
+      "label": "Primeira pergunta aberta",
+      "group": "Layout",
+      "default": false
+    },
+    {
+      "id": "link_label",
+      "type": "text",
+      "label": "Texto do link",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "link",
+      "type": "url",
+      "label": "Link",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "accent-2",
+          "label": "Segundo acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "name": "Barra de vantagens",
+  "icon": "badge-check",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Vantagens",
+      "max": 5,
+      "help": "Frete, trocas, pagamento: o que a sua loja oferece de verdade.",
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "truck",
+              "label": "Frete / Entrega",
+              "image": "/icons/truck.svg"
+            },
+            {
+              "value": "return",
+              "label": "Troca / Devolução",
+              "image": "/icons/return.svg"
+            },
+            {
+              "value": "card",
+              "label": "Cartão de crédito",
+              "image": "/icons/card.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "barcode",
+              "label": "Boleto",
+              "image": "/icons/barcode.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Compra segura",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "shield",
+              "label": "Garantia",
+              "image": "/icons/shield.svg"
+            },
+            {
+              "value": "chat",
+              "label": "Atendimento",
+              "image": "/icons/chat.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente / Brinde",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo / Tempo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "star",
+              "label": "Qualidade / Avaliação",
+              "image": "/icons/star.svg"
+            },
+            {
+              "value": "heart",
+              "label": "Cuidado",
+              "image": "/icons/heart.svg"
+            },
+            {
+              "value": "leaf",
+              "label": "Natural / Vegano",
+              "image": "/icons/leaf.svg"
+            },
+            {
+              "value": "drop",
+              "label": "Hidratação",
+              "image": "/icons/drop.svg"
+            },
+            {
+              "value": "molecule",
+              "label": "Ativos / Fórmula",
+              "image": "/icons/molecule.svg"
+            },
+            {
+              "value": "bottle",
+              "label": "Produto / Frasco",
+              "image": "/icons/bottle.svg"
+            },
+            {
+              "value": "scissors",
+              "label": "Salão",
+              "image": "/icons/scissors.svg"
+            },
+            {
+              "value": "comb",
+              "label": "Pente / Finalização",
+              "image": "/icons/comb.svg"
+            },
+            {
+              "value": "sun",
+              "label": "Proteção térmica / Sol",
+              "image": "/icons/sun.svg"
+            },
+            {
+              "value": "sparkle",
+              "label": "Brilho / Novidade",
+              "image": "/icons/sparkle.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Desconto",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "tag",
+              "label": "Preço",
+              "image": "/icons/tag.svg"
+            },
+            {
+              "value": "award",
+              "label": "Prêmio / Destaque",
+              "image": "/icons/award.svg"
+            },
+            {
+              "value": "package",
+              "label": "Embalagem / Pedido",
+              "image": "/icons/package.svg"
+            },
+            {
+              "value": "check",
+              "label": "Aprovado",
+              "image": "/icons/check.svg"
+            },
+            {
+              "value": "pin",
+              "label": "Endereço / Retirada",
+              "image": "/icons/pin.svg"
+            },
+            {
+              "value": "store",
+              "label": "Loja física",
+              "image": "/icons/store.svg"
+            },
+            {
+              "value": "phone",
+              "label": "Telefone",
+              "image": "/icons/phone.svg"
+            },
+            {
+              "value": "liso",
+              "label": "Cabelo liso",
+              "image": "/icons/liso.svg"
+            },
+            {
+              "value": "ondulado",
+              "label": "Cabelo ondulado",
+              "image": "/icons/ondulado.svg"
+            },
+            {
+              "value": "cacheado",
+              "label": "Cabelo cacheado",
+              "image": "/icons/cacheado.svg"
+            },
+            {
+              "value": "crespo",
+              "label": "Cabelo crespo",
+              "image": "/icons/crespo.svg"
+            }
+          ],
+          "default": "check",
+          "display": "images"
+        },
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        },
+        {
+          "id": "detail",
+          "type": "text",
+          "label": "Detalhe"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "default": [
+        {
+          "icon": "truck",
+          "text": "Entrega para todo o Brasil",
+          "detail": "Com rastreio do pedido"
+        },
+        {
+          "icon": "card",
+          "text": "Parcele no cartão",
+          "detail": "Veja as parcelas no produto"
+        },
+        {
+          "icon": "return",
+          "text": "Troca facilitada",
+          "detail": "Conforme a nossa política"
+        },
+        {
+          "icon": "lock",
+          "text": "Compra segura",
+          "detail": "Seus dados protegidos"
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "type": "select",
+      "label": "Estilo",
+      "options": [
+        {
+          "value": "grid",
+          "label": "Em colunas"
+        },
+        {
+          "value": "inline",
+          "label": "Numa linha"
+        }
+      ],
+      "default": "grid",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "accent-2",
+          "label": "Segundo acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "accent-2"
+    }
+  ]
+}

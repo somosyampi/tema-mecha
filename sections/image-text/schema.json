@@ -1,0 +1,216 @@
+{
+  "name": "Imagem e texto",
+  "icon": "text-banners",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Imagem",
+      "help": "Sem imagem, o tema desenha uma mecha no lugar.",
+      "max": 1
+    },
+    {
+      "id": "number",
+      "type": "text",
+      "label": "Número grande",
+      "group": "Conteúdo",
+      "help": "Um número ou palavra curta sobre a imagem, como 01 ou 4 semanas."
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Feito no salão"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Fórmulas testadas *na cadeira*",
+      "help": "Uma *palavra* entre asteriscos ganha o destaque do tema."
+    },
+    {
+      "id": "text",
+      "type": "richtext",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Cada produto nasce da rotina de quem cuida de cabelo todos os dias: o que funciona na cadeira do salão vai para a sua casa, com o passo a passo para usar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botões",
+      "default": "Conheça a linha",
+      "help": "Vazio, o botão não aparece."
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botões",
+      "help": "Vazio, leva ao início da loja."
+    },
+    {
+      "id": "cta2_label",
+      "type": "text",
+      "label": "Texto do segundo botão",
+      "group": "Botões",
+      "help": "Um botão de contorno, ao lado do primeiro."
+    },
+    {
+      "id": "cta2_link",
+      "type": "url",
+      "label": "Link do segundo botão",
+      "group": "Botões"
+    },
+    {
+      "id": "flip",
+      "type": "boolean",
+      "label": "Imagem à direita",
+      "group": "Layout",
+      "default": false
+    },
+    {
+      "id": "media_width",
+      "type": "select",
+      "label": "Largura da imagem",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "narrow",
+          "label": "Estreita"
+        },
+        {
+          "value": "half",
+          "label": "Metade"
+        },
+        {
+          "value": "wide",
+          "label": "Larga"
+        }
+      ],
+      "default": "half",
+      "display": "buttons"
+    },
+    {
+      "id": "valign",
+      "type": "select",
+      "label": "Alinhamento vertical",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "top",
+          "label": "Em cima"
+        },
+        {
+          "value": "center",
+          "label": "No meio"
+        },
+        {
+          "value": "bottom",
+          "label": "Embaixo"
+        }
+      ],
+      "default": "center",
+      "display": "buttons"
+    },
+    {
+      "id": "ratio",
+      "type": "select",
+      "label": "Formato da imagem",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "portrait",
+          "label": "Retrato"
+        },
+        {
+          "value": "square",
+          "label": "Quadrado"
+        },
+        {
+          "value": "landscape",
+          "label": "Paisagem"
+        }
+      ],
+      "default": "portrait",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "accent-2",
+          "label": "Segundo acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

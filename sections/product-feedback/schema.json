@@ -1,0 +1,35 @@
+{
+  "name": "Avaliações e dúvidas",
+  "icon": "comment",
+  "pages": [
+    "product"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "visible",
+      "type": "number",
+      "label": "Avaliações à mostra",
+      "group": "Conteúdo",
+      "min": 0,
+      "max": 24,
+      "step": 1,
+      "default": 4,
+      "help": "As outras ficam no \"ver mais\"; 0 mostra todas."
+    },
+    {
+      "id": "reviews_title",
+      "type": "text",
+      "label": "Título das avaliações",
+      "group": "Conteúdo",
+      "default": "Avaliações"
+    },
+    {
+      "id": "questions_title",
+      "type": "text",
+      "label": "Título das dúvidas",
+      "group": "Conteúdo",
+      "default": "Dúvidas"
+    }
+  ]
+}

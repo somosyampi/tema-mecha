@@ -1,0 +1,218 @@
+{
+  "name": "Qual é o seu cabelo?",
+  "icon": "grid-2-plus",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Compre pelo seu fio"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Qual é o seu *cabelo*?",
+      "help": "Uma *palavra* entre asteriscos ganha o destaque do tema."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Tipos",
+      "group": "Conteúdo",
+      "max": 6,
+      "help": "Sem link, cada tipo leva à busca pelo nome. Sem foto, o tema desenha a curvatura do fio.",
+      "fields": [
+        {
+          "id": "name",
+          "type": "text",
+          "label": "Nome"
+        },
+        {
+          "id": "code",
+          "type": "text",
+          "label": "Código",
+          "help": "Como 2A–2C."
+        },
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Curvatura",
+          "options": [
+            {
+              "value": "liso",
+              "label": "Liso",
+              "image": "/icons/liso.svg"
+            },
+            {
+              "value": "ondulado",
+              "label": "Ondulado",
+              "image": "/icons/ondulado.svg"
+            },
+            {
+              "value": "cacheado",
+              "label": "Cacheado",
+              "image": "/icons/cacheado.svg"
+            },
+            {
+              "value": "crespo",
+              "label": "Crespo",
+              "image": "/icons/crespo.svg"
+            }
+          ],
+          "default": "liso",
+          "display": "images"
+        },
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto curto"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        },
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Foto"
+        }
+      ],
+      "default": [
+        {
+          "name": "Liso",
+          "code": "1A–1C",
+          "icon": "liso",
+          "text": "Fio sem curvatura, que pesa fácil."
+        },
+        {
+          "name": "Ondulado",
+          "code": "2A–2C",
+          "icon": "ondulado",
+          "text": "Ondas em S, com volume na medida."
+        },
+        {
+          "name": "Cacheado",
+          "code": "3A–3C",
+          "icon": "cacheado",
+          "text": "Cachos definidos, que pedem umidade."
+        },
+        {
+          "name": "Crespo",
+          "code": "4A–4C",
+          "icon": "crespo",
+          "text": "Curvatura fechada, que pede nutrição."
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "ruler",
+          "label": "Régua"
+        },
+        {
+          "value": "cards",
+          "label": "Cartões"
+        }
+      ],
+      "default": "ruler",
+      "display": "buttons",
+      "help": "Régua: os tipos lado a lado, do liso ao crespo, como uma escala. Cartões: blocos com a curvatura grande."
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "left",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        }
+      ],
+      "default": "left",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "accent-2",
+          "label": "Segundo acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

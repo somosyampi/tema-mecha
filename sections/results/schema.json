@@ -1,0 +1,179 @@
+{
+  "name": "Resultados em números",
+  "icon": "medal",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "manual": "Estes números são definidos por você, e não pela loja. Use dados verdadeiros e diga a fonte: informação falsa pode ser propaganda enganosa (Código de Defesa do Consumidor, art. 37).",
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Em números"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "O cronograma *funciona*",
+      "help": "Uma *palavra* entre asteriscos ganha o destaque do tema."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Números",
+      "group": "Conteúdo",
+      "max": 4,
+      "help": "Só números verdadeiros, como os de uma pesquisa com as suas clientes. Diga a fonte no campo abaixo.",
+      "fields": [
+        {
+          "id": "value",
+          "type": "text",
+          "label": "Número",
+          "placeholder": "92%"
+        },
+        {
+          "id": "unit",
+          "type": "text",
+          "label": "Unidade",
+          "help": "Pequena, ao lado do número."
+        },
+        {
+          "id": "label",
+          "type": "text",
+          "label": "O que o número diz"
+        }
+      ],
+      "default": [
+        {
+          "value": "4",
+          "unit": "semanas",
+          "label": "de cronograma para o ciclo completo"
+        },
+        {
+          "value": "3",
+          "unit": "etapas",
+          "label": "hidratação, nutrição e reconstrução"
+        },
+        {
+          "value": "12",
+          "unit": "lavagens",
+          "label": "cada uma com o tratamento certo"
+        }
+      ]
+    },
+    {
+      "id": "source",
+      "type": "text",
+      "label": "Fonte",
+      "group": "Conteúdo",
+      "help": "De onde vêm os números, como \"Pesquisa com 200 clientes, em março de 2026\"."
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "giant",
+          "label": "Números gigantes"
+        },
+        {
+          "value": "cards",
+          "label": "Cartões"
+        }
+      ],
+      "default": "giant",
+      "display": "buttons"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento do título",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "left",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        }
+      ],
+      "default": "left",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "accent-2",
+          "label": "Segundo acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "contrast",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

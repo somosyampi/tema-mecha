@@ -1,0 +1,289 @@
+{
+  "name": "Cronograma capilar",
+  "icon": "list-numbers",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "O cronograma do salão"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Cronograma *capilar*",
+      "help": "Uma *palavra* entre asteriscos ganha o destaque do tema."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Quatro semanas, três etapas. Alterne hidratação, nutrição e reconstrução e devolva ao fio o que ele perde no dia a dia."
+    },
+    {
+      "id": "h_name",
+      "type": "text",
+      "label": "Nome",
+      "group": "Etapa H",
+      "default": "Hidratação"
+    },
+    {
+      "id": "h_text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Etapa H",
+      "default": "Devolve a água do fio: maciez, brilho e menos frizz."
+    },
+    {
+      "id": "h_product",
+      "type": "product",
+      "label": "Produto da etapa",
+      "group": "Etapa H",
+      "help": "Aparece com a foto e o preço. Sem produto, vale o link abaixo."
+    },
+    {
+      "id": "h_link",
+      "type": "url",
+      "label": "Link da etapa",
+      "group": "Etapa H",
+      "help": "Uma coleção com os produtos da etapa."
+    },
+    {
+      "id": "n_name",
+      "type": "text",
+      "label": "Nome",
+      "group": "Etapa N",
+      "default": "Nutrição"
+    },
+    {
+      "id": "n_text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Etapa N",
+      "default": "Repõe os óleos do fio: pontas seladas e sem ressecamento."
+    },
+    {
+      "id": "n_product",
+      "type": "product",
+      "label": "Produto da etapa",
+      "group": "Etapa N",
+      "help": "Aparece com a foto e o preço. Sem produto, vale o link abaixo."
+    },
+    {
+      "id": "n_link",
+      "type": "url",
+      "label": "Link da etapa",
+      "group": "Etapa N",
+      "help": "Uma coleção com os produtos da etapa."
+    },
+    {
+      "id": "r_name",
+      "type": "text",
+      "label": "Nome",
+      "group": "Etapa R",
+      "default": "Reconstrução"
+    },
+    {
+      "id": "r_text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Etapa R",
+      "default": "Repõe a massa do fio: mais força e menos quebra."
+    },
+    {
+      "id": "r_product",
+      "type": "product",
+      "label": "Produto da etapa",
+      "group": "Etapa R",
+      "help": "Aparece com a foto e o preço. Sem produto, vale o link abaixo."
+    },
+    {
+      "id": "r_link",
+      "type": "url",
+      "label": "Link da etapa",
+      "group": "Etapa R",
+      "help": "Uma coleção com os produtos da etapa."
+    },
+    {
+      "id": "weeks",
+      "type": "list",
+      "label": "Semanas",
+      "group": "Semanas",
+      "max": 8,
+      "help": "As etapas de cada semana, na ordem das lavagens: H para hidratação, N para nutrição e R para reconstrução, como H N H.",
+      "fields": [
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Nome"
+        },
+        {
+          "id": "plan",
+          "type": "text",
+          "label": "Etapas",
+          "placeholder": "H N H"
+        }
+      ],
+      "default": [
+        {
+          "label": "Semana 1",
+          "plan": "H N H"
+        },
+        {
+          "label": "Semana 2",
+          "plan": "H N R"
+        },
+        {
+          "label": "Semana 3",
+          "plan": "H N H"
+        },
+        {
+          "label": "Semana 4",
+          "plan": "N H R"
+        }
+      ]
+    },
+    {
+      "id": "wash_label",
+      "type": "text",
+      "label": "Nome das colunas",
+      "group": "Semanas",
+      "default": "Lavagem"
+    },
+    {
+      "id": "step_link_label",
+      "type": "text",
+      "label": "Texto do link das etapas",
+      "group": "Conteúdo",
+      "default": "Ver produtos"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "calendar",
+          "label": "Calendário"
+        },
+        {
+          "value": "weeks",
+          "label": "Semana a semana"
+        }
+      ],
+      "default": "calendar",
+      "display": "buttons",
+      "help": "Calendário: uma tabela, com as semanas nas linhas e as lavagens nas colunas. Semana a semana: um cartão por semana."
+    },
+    {
+      "id": "key",
+      "type": "text",
+      "label": "Linha da etapa nas especificações",
+      "group": "Na página de produto",
+      "default": "Etapa, Etapa do cronograma",
+      "help": "Na página de produto e na landing page, as lavagens da etapa do produto ficam em destaque. A etapa vem do selo do produto (Hidratação, Nutrição ou Reconstrução) ou desta linha das especificações, como \"Etapa: Nutrição\". Separe nomes alternativos por vírgula."
+    },
+    {
+      "id": "only_with_step",
+      "type": "boolean",
+      "label": "Só nos produtos com etapa",
+      "group": "Na página de produto",
+      "default": false
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botões",
+      "help": "Vazio, o botão não aparece."
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botões"
+    },
+    {
+      "id": "cta2_label",
+      "type": "text",
+      "label": "Texto do segundo botão",
+      "group": "Botões",
+      "help": "Um botão de contorno, ao lado do primeiro."
+    },
+    {
+      "id": "cta2_link",
+      "type": "url",
+      "label": "Link do segundo botão",
+      "group": "Botões"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "accent-2",
+          "label": "Segundo acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "surface",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

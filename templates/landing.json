@@ -1,0 +1,113 @@
+{
+  "sections": [
+    {
+      "id": "contagem",
+      "type": "kit-countdown"
+    },
+    {
+      "id": "compra",
+      "type": "kit-offer"
+    },
+    {
+      "id": "garantias",
+      "type": "kit-guarantees",
+      "settings": {
+        "items": [
+          {
+            "icon": "truck",
+            "title": "Entrega para todo o Brasil",
+            "text": "Você acompanha o pedido do envio até a sua porta."
+          },
+          {
+            "icon": "return",
+            "title": "Troca facilitada",
+            "text": "Se não servir, a gente resolve, conforme a nossa política."
+          },
+          {
+            "icon": "lock",
+            "title": "Compra segura",
+            "text": "Seus dados protegidos do começo ao fim."
+          }
+        ]
+      }
+    },
+    {
+      "id": "antes-e-depois",
+      "type": "before-after"
+    },
+    {
+      "id": "cronograma",
+      "type": "schedule",
+      "settings": {
+        "scheme": "surface"
+      }
+    },
+    {
+      "id": "como-usar",
+      "type": "how-to"
+    },
+    {
+      "id": "resultados",
+      "type": "results"
+    },
+    {
+      "id": "comparativo",
+      "type": "compare"
+    },
+    {
+      "id": "avaliacoes",
+      "type": "kit-reviews"
+    },
+    {
+      "id": "perguntas",
+      "type": "kit-faq",
+      "settings": {
+        "items": [
+          {
+            "question": "Em quanto tempo vejo o resultado?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Muita gente sente o fio mais macio já nas primeiras lavagens. O ciclo completo do cronograma leva quatro semanas."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "question": "Serve para o meu tipo de cabelo?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Veja os tipos indicados logo abaixo do preço. Na dúvida, fale com a gente antes de comprar."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "question": "Como funciona a troca?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Você pode trocar ou devolver conforme a nossa política de trocas, que fica no rodapé da página."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "barra",
+      "type": "buy-bar"
+    }
+  ]
+}

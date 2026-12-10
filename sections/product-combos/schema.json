@@ -1,0 +1,128 @@
+{
+  "name": "Rotina completa",
+  "icon": "shirts-plus",
+  "pages": [
+    "product"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Complete a rotina"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Rotina *completa*",
+      "help": "Uma *palavra* entre asteriscos ganha o destaque do tema."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Os kits e as combinações com este produto, com o preço de kit."
+    },
+    {
+      "id": "show_kits",
+      "type": "boolean",
+      "label": "Kits do produto",
+      "group": "Conteúdo",
+      "default": true,
+      "help": "Os kits do catálogo que levam este produto."
+    },
+    {
+      "id": "kits_title",
+      "type": "text",
+      "label": "Sobretítulo dos kits",
+      "group": "Conteúdo",
+      "default": "Leve o kit"
+    },
+    {
+      "id": "combos_title",
+      "type": "text",
+      "label": "Título do compre junto",
+      "group": "Conteúdo",
+      "default": "Compre junto e economize"
+    },
+    {
+      "id": "style",
+      "type": "select",
+      "label": "Estilo do compre junto",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "boxed",
+          "label": "Em destaque"
+        },
+        {
+          "value": "plain",
+          "label": "Simples"
+        }
+      ],
+      "default": "boxed",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "accent-2",
+          "label": "Segundo acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

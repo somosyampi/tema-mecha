@@ -1,0 +1,145 @@
+{
+  "name": "Kits tratamento",
+  "icon": "shirts-plus",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Rotina completa"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Kits *tratamento*",
+      "help": "Uma *palavra* entre asteriscos ganha o destaque do tema."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "A rotina inteira num pedido só, com o preço de kit. A economia aparece em cada um."
+    },
+    {
+      "id": "collection",
+      "type": "collection",
+      "label": "Coleção dos kits",
+      "group": "Conteúdo",
+      "products": 5
+    },
+    {
+      "id": "cta",
+      "type": "text",
+      "label": "Texto do botão do kit em destaque",
+      "group": "Conteúdo",
+      "default": "Quero este kit"
+    },
+    {
+      "id": "link_label",
+      "type": "text",
+      "label": "Link para a coleção",
+      "group": "Conteúdo",
+      "default": "Ver todos os kits",
+      "help": "Vazio, o link não aparece."
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "feature",
+          "label": "Um em destaque"
+        },
+        {
+          "value": "grid",
+          "label": "Grade"
+        }
+      ],
+      "default": "feature",
+      "display": "buttons",
+      "help": "Um em destaque: o primeiro kit da coleção grande, com a economia, e os outros ao lado."
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Kits por linha na grade",
+      "group": "Layout",
+      "min": 2,
+      "max": 5,
+      "step": 1,
+      "default": 4,
+      "visible_if": {
+        "layout": "grid"
+      }
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "accent-2",
+          "label": "Segundo acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

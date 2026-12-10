@@ -1,0 +1,132 @@
+{
+  "name": "Rodapé",
+  "icon": "footer",
+  "pages": [],
+  "groups": [
+    "footer"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "logo",
+      "type": "boolean",
+      "label": "Logo da loja",
+      "group": "Marca",
+      "default": true,
+      "help": "Sem logo cadastrado, aparece o nome da loja."
+    },
+    {
+      "id": "tagline",
+      "type": "text",
+      "label": "Frase da marca",
+      "group": "Marca",
+      "default": "Cuidado de salão, todo dia, em casa."
+    },
+    {
+      "id": "description",
+      "type": "boolean",
+      "label": "Descrição da loja",
+      "group": "Marca",
+      "default": true
+    },
+    {
+      "id": "categories",
+      "type": "boolean",
+      "label": "Coluna de categorias",
+      "group": "Colunas",
+      "default": true
+    },
+    {
+      "id": "categories_title",
+      "type": "text",
+      "label": "Título das categorias",
+      "group": "Colunas",
+      "default": "Produtos"
+    },
+    {
+      "id": "pages_title",
+      "type": "text",
+      "label": "Título do atendimento",
+      "group": "Colunas",
+      "default": "Atendimento"
+    },
+    {
+      "id": "contact_title",
+      "type": "text",
+      "label": "Título do contato",
+      "group": "Colunas",
+      "default": "Fale com a gente"
+    },
+    {
+      "id": "whatsapp",
+      "type": "boolean",
+      "label": "WhatsApp",
+      "group": "Contato",
+      "default": true,
+      "help": "Os contatos e as redes vêm dos dados da loja."
+    },
+    {
+      "id": "phone",
+      "type": "boolean",
+      "label": "Telefone",
+      "group": "Contato",
+      "default": false
+    },
+    {
+      "id": "email",
+      "type": "boolean",
+      "label": "E-mail",
+      "group": "Contato",
+      "default": true
+    },
+    {
+      "id": "instagram",
+      "type": "boolean",
+      "label": "Instagram",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "facebook",
+      "type": "boolean",
+      "label": "Facebook",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "tiktok",
+      "type": "boolean",
+      "label": "TikTok",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "youtube",
+      "type": "boolean",
+      "label": "YouTube",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "pinterest",
+      "type": "boolean",
+      "label": "Pinterest",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "twitter",
+      "type": "boolean",
+      "label": "X",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "payments",
+      "type": "boolean",
+      "label": "Formas de pagamento",
+      "group": "Rodapé",
+      "default": true
+    }
+  ]
+}

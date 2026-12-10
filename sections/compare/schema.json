@@ -1,0 +1,158 @@
+{
+  "name": "Comparativo",
+  "icon": "grid-2-plus",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Por que em kit"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Rotina completa x *avulso*",
+      "help": "Uma *palavra* entre asteriscos ganha o destaque do tema."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "ours_label",
+      "type": "text",
+      "label": "Coluna em destaque",
+      "group": "Conteúdo",
+      "default": "Kit cronograma"
+    },
+    {
+      "id": "theirs_label",
+      "type": "text",
+      "label": "Outra coluna",
+      "group": "Conteúdo",
+      "default": "Produtos avulsos"
+    },
+    {
+      "id": "rows",
+      "type": "list",
+      "label": "Linhas",
+      "group": "Conteúdo",
+      "max": 10,
+      "help": "Compare só o que você pode comprovar. \"Sim\" vira ✓ e \"Não\" (ou vazio) vira ✗; outro texto aparece como está.",
+      "fields": [
+        {
+          "id": "feature",
+          "type": "text",
+          "label": "Item"
+        },
+        {
+          "id": "ours",
+          "type": "text",
+          "label": "Coluna em destaque"
+        },
+        {
+          "id": "theirs",
+          "type": "text",
+          "label": "Outra coluna"
+        }
+      ],
+      "default": [
+        {
+          "feature": "As três etapas: hidratação, nutrição e reconstrução",
+          "ours": "Sim",
+          "theirs": "Uma por vez"
+        },
+        {
+          "feature": "Ordem de uso, semana a semana",
+          "ours": "Sim",
+          "theirs": "Não"
+        },
+        {
+          "feature": "Fórmulas da mesma linha, que se completam",
+          "ours": "Sim",
+          "theirs": "Não"
+        },
+        {
+          "feature": "Preço de kit",
+          "ours": "Sim",
+          "theirs": "Não"
+        }
+      ]
+    },
+    {
+      "id": "note",
+      "type": "text",
+      "label": "Observação",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "accent-2",
+          "label": "Segundo acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}
