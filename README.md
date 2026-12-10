@@ -62,7 +62,8 @@ trabalhar no tema.
 As três vêm do Google Fonts e são servidas pelo próprio tema, em `public/fonts/`, só nos subconjuntos
 latin e latin-ext. Todas usam a [SIL Open Font License 1.1](https://openfontlicense.org).
 
-- [Big Shoulders Display](https://fonts.google.com/specimen/Big+Shoulders+Display), de Patric King.
+- [Big Shoulders Display](https://fonts.google.com/specimen/Big+Shoulders+Display), desenhada para a
+  identidade da cidade de Chicago.
 - [Albert Sans](https://fonts.google.com/specimen/Albert+Sans), de Andreas Rasmussen.
 - [Red Hat Display](https://fonts.google.com/specimen/Red+Hat+Display), da MCKL.
 
