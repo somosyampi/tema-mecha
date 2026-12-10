@@ -2809,7 +2809,7 @@ body:has(main[data-over]) .site-header[data-transparent]:not([data-sticky]) .log
 }
 
 :is([data-scheme='contrast'], [data-scheme='accent-2']) .results-list small {
-  color: var(--c-step-n);
+  color: color-mix(in srgb, var(--c-step-n) 45%, var(--fg));
 }
 
 .results-list dt {
