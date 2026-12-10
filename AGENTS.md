@@ -46,7 +46,7 @@ explica o uso; este arquivo, como trabalhar no tema.
    contexto (`--bg`, `--fg`, `--fg-2`, `--line`, `--tint`, `--hi`, `--btn`), que o esquema de cores
    (`data-scheme`: fundo, superfície, acento, segundo acento ou contraste) de cada seção troca. As etapas do
    cronograma têm cores próprias (`--c-step-h`, `--c-step-n`, `--c-step-r`). Cor fixa no CSS, só no que fica
-   sobre foto.
+   sobre foto. Os desenhos de `src/art.tsx` levam as cores no próprio SVG, também pelos tokens.
 6. **O `schema.json` é o contrato com o editor e com a API.** Patch e minor só acrescentam campos, com valor
    padrão. Renomear, trocar o tipo ou tirar um campo ou uma seção é versão major e pede migração da configuração
    das lojas.

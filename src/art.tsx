@@ -45,6 +45,8 @@ export function HairArt({ kind }: { kind: Hair }) {
   )
 }
 
+const STRANDS = ['text', 'accent', 'step-h', 'step-n', 'step-r']
+
 export function MechaArt({ className = 'mecha-art' }: { className?: string }) {
   const strands = 9
   const thick = 30
@@ -53,7 +55,7 @@ export function MechaArt({ className = 'mecha-art' }: { className?: string }) {
       {range(strands).map((k) => (
         <path
           key={k}
-          className={`strand strand-${k % 5}`}
+          style={{ stroke: `var(--c-${STRANDS[k % 5]})` }}
           strokeWidth={thick + 2}
           d={path(range(61).map((i) => {
             const y = -60 + (1120 * i) / 60
@@ -73,19 +75,19 @@ const seeded = (seed: number) => () => {
 export function FiberArt({ state }: { state: 'before' | 'after' }) {
   if (state === 'after')
     return (
-      <svg className="fiber-art" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" fill="none" strokeLinecap="round" aria-hidden="true">
+      <svg className="fiber-art" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" fill="none" strokeLinecap="round" style={{ background: 'var(--c-accent)', stroke: 'var(--c-accent-2)' }} aria-hidden="true">
         {range(14).map((k) => (
-          <path key={k} className={k % 4 === 1 ? 'fiber-shine' : 'fiber'} strokeWidth={k % 4 === 1 ? 4 : 9} d={path(range(41).map((i) => [40 + k * 24 + 26 * Math.sin((i / 40) * Math.PI * 2.4 + k * 0.05), -20 + (540 * i) / 40]))} />
+          <path key={k} style={k % 4 === 1 ? { stroke: 'rgb(255 255 255 / 0.75)' } : undefined} strokeWidth={k % 4 === 1 ? 4 : 9} d={path(range(41).map((i) => [40 + k * 24 + 26 * Math.sin((i / 40) * Math.PI * 2.4 + k * 0.05), -20 + (540 * i) / 40]))} />
         ))}
       </svg>
     )
   const random = seeded(7)
   return (
-    <svg className="fiber-art" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" fill="none" strokeLinecap="round" aria-hidden="true">
+    <svg className="fiber-art" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" fill="none" strokeLinecap="round" style={{ background: 'var(--c-surface)', stroke: 'color-mix(in srgb, var(--c-muted) 70%, var(--c-surface))' }} aria-hidden="true">
       {range(34).map((k) => {
         const x = -10 + k * 12.5 + random() * 8
         const points: Point[] = range(13).map((i) => [x + 18 * Math.sin(i * 0.9 + k) + (random() - 0.5) * (10 + i * 4), -20 + i * 45 + (random() - 0.5) * 20])
-        return <path key={k} className="fiber" strokeWidth={1.5 + random() * 2.5} d={curve(points)} />
+        return <path key={k} strokeWidth={1.5 + random() * 2.5} d={curve(points)} />
       })}
     </svg>
   )
@@ -101,13 +103,13 @@ export function Sticker({ id, text }: { id: string; text: string }) {
       <defs>
         <path id={`anel-${id}`} d="M100 100m-76 0a76 76 0 1 1 152 0a76 76 0 1 1-152 0" />
       </defs>
-      <circle cx="100" cy="100" r="99" className="sticker-disc" />
-      <text className="sticker-text">
+      <circle cx="100" cy="100" r="99" style={{ fill: 'var(--c-step-n)' }} />
+      <text className="sticker-text" style={{ fill: 'var(--c-step-text)' }}>
         <textPath href={`#anel-${id}`} textLength="477" lengthAdjust="spacing">
           {ring}
         </textPath>
       </text>
-      <path className="sticker-mark" d={strand('cacheado', 100, 70, 60, 9)} fill="none" strokeWidth="4" strokeLinecap="round" />
+      <path d={strand('cacheado', 100, 70, 60, 9)} fill="none" style={{ stroke: 'var(--c-step-text)' }} strokeWidth="4" strokeLinecap="round" />
     </svg>
   )
 }

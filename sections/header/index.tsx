@@ -88,7 +88,6 @@ export default function Header({ settings, store, model }: Props) {
       data-style={style}
       data-sticky={global.header_sticky !== false || undefined}
       data-transparent={global.header_transparent || undefined}
-      data-mobile-menu={global.mobile_menu}
       data-divider={settings.divider || undefined}
     >
       <div className="header-bar wrap">
@@ -135,7 +134,7 @@ export default function Header({ settings, store, model }: Props) {
         </div>
       </div>
 
-      <nav id="menu" popover="auto" className="menu" aria-label="Menu">
+      <nav id="menu" popover="auto" className="menu" aria-label="Menu" data-full={global.mobile_menu === 'fullscreen' || undefined} data-scheme={global.mobile_menu === 'fullscreen' ? 'accent' : undefined}>
         <div className="menu-head">
           <p className="eyebrow">Menu</p>
           <button className="icon-button" popoverTarget="menu" popoverTargetAction="hide" aria-label="Fechar menu">

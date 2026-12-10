@@ -74,6 +74,8 @@ function Content({ model }: { model: Model }) {
 export function Page({ model }: { model: Model }) {
   const { store, settings } = model
   const landing = model.page === 'landing'
+  const first = model.sections[0]
+  const overHero = first?.type === 'hero' && settings.hero_style === 'image' && !!(first.settings.banners as unknown[] | undefined)?.length
 
   return (
     <>
@@ -86,6 +88,7 @@ export function Page({ model }: { model: Model }) {
           id="conteudo"
           data-width={settings.page_layout === 'full' ? 'full' : undefined}
           data-page={model.page}
+          data-over={overHero || undefined}
           data-heading={String(settings.font_heading ?? 'Big Shoulders').includes('Big Shoulders') ? undefined : 'wide'}
           data-lp={landing ? settings.lp_style || 'poster' : undefined}
           data-lp-offer={landing ? settings.lp_offer || 'side' : undefined}
