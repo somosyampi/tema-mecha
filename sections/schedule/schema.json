@@ -1,6 +1,6 @@
 {
   "name": "Cronograma capilar",
-  "icon": "list-numbers",
+  "icon": "calendar",
   "pages": [
     "home",
     "product",

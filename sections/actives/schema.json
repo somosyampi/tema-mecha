@@ -1,6 +1,6 @@
 {
   "name": "Ativos",
-  "icon": "flask",
+  "icon": "lab-test",
   "pages": [
     "home",
     "product",
