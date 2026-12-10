@@ -1,6 +1,6 @@
 {
   "name": "Mecha",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "model": 2,
   "hosts": {
     "frame": [
@@ -23,7 +23,8 @@
       "Estilos para cabeçalho, banner, card, produto, carrinho, rodapé e filtros"
     ],
     "changes": [
-      "Primeira versão do Mecha: cronograma capilar, compra por tipo de cabelo, antes e depois e landing pages com comparativo e barra de compra fixa."
+      "Títulos com mais espaço entre as linhas: a cedilha e os acentos das maiúsculas não encostam mais na linha de cima nem na de baixo",
+      "Capturas do catálogo refeitas com a entrelinha nova"
     ],
     "segments": [
       "beleza"
