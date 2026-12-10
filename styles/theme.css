@@ -55,6 +55,7 @@
 
 :root:has(main[data-heading='wide']) {
   --hw: 0.66;
+  --lh: 1.28;
 }
 
 [data-scheme] {
