@@ -1,4 +1,4 @@
-import { LandingOffer } from '@yampi/store-components/landing-offer'
+import { LandingOffer } from '@useyampi/store-components/landing-offer'
 import { HairChips } from '../../src/hair'
 import type { Props } from '../../src/shared'
 import { PHOTO_SIZES, THUMB } from '../product-main'

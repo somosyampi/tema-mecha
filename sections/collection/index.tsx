@@ -1,4 +1,4 @@
-import type { CollectionValue } from '@yampi/storefront-core/model'
+import type { CollectionValue } from '@useyampi/storefront-core/model'
 import { ExampleProducts } from '../../src/card'
 import { Block, Heading, Hint, More, type Props } from '../../src/shared'
 import { Shelf } from '../../src/shelf'

@@ -1,5 +1,5 @@
 import { Icon, productHair, type Hair } from './shared'
-import type { ProductPage } from '@yampi/storefront-core/model'
+import type { ProductPage } from '@useyampi/storefront-core/model'
 
 export const HAIR_NAMES: Record<Hair, string> = { liso: 'Liso', ondulado: 'Ondulado', cacheado: 'Cacheado', crespo: 'Crespo' }
 

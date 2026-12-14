@@ -1,5 +1,5 @@
-import { Combos } from '@yampi/store-components/combos'
-import { KitOffer } from '@yampi/store-components/kit'
+import { Combos } from '@useyampi/store-components/combos'
+import { KitOffer } from '@useyampi/store-components/kit'
 import { Block, Heading, Hint, type Props } from '../../src/shared'
 
 export default function ProductCombos({ settings, model, preview }: Props) {

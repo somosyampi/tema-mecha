@@ -1,6 +1,6 @@
 import { route, payment, type Props } from '../../src/shared'
 import Link from '../../src/shims/link'
-import type { Store } from '@yampi/storefront-core/model'
+import type { Store } from '@useyampi/storefront-core/model'
 
 function conditions(store: Store) {
   const { pix, parcels } = payment(store)

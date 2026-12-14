@@ -1,4 +1,4 @@
-import type { ImageValue } from '@yampi/storefront-core/model'
+import type { ImageValue } from '@useyampi/storefront-core/model'
 import type { CSSProperties } from 'react'
 import { FiberArt } from '../../src/art'
 import { CompareRange } from '../../src/compare'
