@@ -1,6 +1,6 @@
-import { brl } from '@yampi/store-components/lib/format'
-import { OFFER_ID } from '@yampi/store-components/lib/landing'
-import { Price } from '@yampi/store-components/price'
+import { brl } from '@useyampi/store-components/lib/format'
+import { OFFER_ID } from '@useyampi/store-components/lib/landing'
+import { Price } from '@useyampi/store-components/price'
 import { Icon, type Props } from '../../src/shared'
 import Image from '../../src/shims/image'
 

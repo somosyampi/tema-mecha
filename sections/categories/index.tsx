@@ -1,5 +1,5 @@
-import { https } from '@yampi/store-components/lib/home'
-import type { CategoryValue, ImageValue, Store } from '@yampi/storefront-core/model'
+import { https } from '@useyampi/store-components/lib/home'
+import type { CategoryValue, ImageValue, Store } from '@useyampi/storefront-core/model'
 import type { CSSProperties } from 'react'
 import { HairArt } from '../../src/art'
 import { Block, Heading, HAIR, Icon, type Props } from '../../src/shared'

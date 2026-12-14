@@ -1,5 +1,5 @@
-import type { CardProduct } from '@yampi/store-components/lib/types'
-import type { Model } from '@yampi/storefront-core/model'
+import type { CardProduct } from '@useyampi/store-components/lib/types'
+import type { Model } from '@useyampi/storefront-core/model'
 import { Fragment, type CSSProperties, type ReactNode } from 'react'
 import { Products } from './card'
 

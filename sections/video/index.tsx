@@ -1,4 +1,4 @@
-import { Video } from '@yampi/store-components/video'
+import { Video } from '@useyampi/store-components/video'
 import { MechaArt } from '../../src/art'
 import { Block, Heading, Hint, type Props } from '../../src/shared'
 

@@ -1,5 +1,5 @@
-import type { CardProduct } from '@yampi/store-components/lib/types'
-import { Price } from '@yampi/store-components/price'
+import type { CardProduct } from '@useyampi/store-components/lib/types'
+import { Price } from '@useyampi/store-components/price'
 import { Actions, Block, Heading, Hint, Icon, productSteps, route, STEPS, type Props, type Settings, type Step } from '../../src/shared'
 import Image from '../../src/shims/image'
 import Link from '../../src/shims/link'

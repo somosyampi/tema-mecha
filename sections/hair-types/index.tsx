@@ -1,4 +1,4 @@
-import type { ImageValue } from '@yampi/storefront-core/model'
+import type { ImageValue } from '@useyampi/storefront-core/model'
 import type { CSSProperties } from 'react'
 import { HairArt } from '../../src/art'
 import { Block, Heading, HAIR, Icon, route, type Hair, type Props, type Settings } from '../../src/shared'
